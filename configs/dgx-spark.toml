@@ -1,0 +1,6 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# Model branch: 4.0bpw. Pass its downloaded directory to serve.
+# Context per request includes input and output; sized by tensorfold-native plan.
+context = 1048576
+parallel = 8
+kv-cache = "fp8"

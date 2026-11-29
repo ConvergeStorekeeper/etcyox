@@ -1,0 +1,434 @@
+{
+  "model": "4.0bpw",
+  "compute_capability": 120,
+  "unified": false,
+  "parallel": 8,
+  "kv_cache": "fp8",
+  "drafts": true,
+  "drafter": "DFlash2",
+  "last_loop_kv": false,
+  "host_embed": true,
+  "model_cap": 1048576,
+  "maximum": 679664,
+  "rounded_down": 678912,
+  "model_cap_binds": false,
+  "memory": {
+    "total": {
+      "bytes": 34190917632,
+      "gib": 31.8427734375
+    },
+    "startup_free": {
+      "bytes": 32765902848,
+      "gib": 30.515625
+    },
+    "driver_allowance": {
+      "bytes": 351272960,
+      "gib": 0.3271484375
+    },
+    "desktop_allowance": {
+      "bytes": 1073741824,
+      "gib": 1
+    },
+    "reserve": {
+      "bytes": 1073741824,
+      "gib": 1
+    },
+    "limit": null
+  },
+  "result": {
+    "context": 679664,
+    "pool_tokens": 681472,
+    "fixed_bytes_per_stream": 331130756,
+    "prefix_retention": {
+      "pages": 2662,
+      "bytes": 11514150912,
+      "marks": 64
+    },
+    "admitted": true,
+    "refused_at": null,
+    "message": null,
+    "components": {
+      "target_weights": {
+        "bytes": 13796840448,
+        "gib": 12.849308967590332
+      },
+      "vision_weights": null,
+      "vision_working": null,
+      "vision_prompt_rows": null,
+      "drafter_weights_and_padding": {
+        "bytes": 522273240,
+        "gib": 0.4864048585295677
+      },
+      "drafter_prepared_head": {
+        "bytes": 0,
+        "gib": 0
+      },
+      "dense_scratch": {
+        "bytes": 9570304,
+        "gib": 0.008913040161132812
+      },
+      "model_working": {
+        "bytes": 3118299888,
+        "gib": 2.9041430801153183
+      },
+      "backend_shared": {
+        "bytes": 6406480,
+        "gib": 0.005966499447822571
+      },
+      "drafter_shared_other": {
+        "bytes": 31261696,
+        "gib": 0.029114723205566406
+      },
+      "drafter_shared_taps": {
+        "bytes": 37748736,
+        "gib": 0.03515625
+      },
+      "drafter_attention_partials": {
+        "bytes": 4259840,
+        "gib": 0.00396728515625
+      },
+      "target_global_kv": {
+        "bytes": 11514150912,
+        "gib": 10.723388671875
+      },
+      "target_page_table": {
+        "bytes": 10620,
+        "gib": 9.890645742416382e-06
+      },
+      "target_local_kv": {
+        "bytes": 259522560,
+        "gib": 0.24169921875
+      },
+      "target_conv": {
+        "bytes": 3833856,
+        "gib": 0.003570556640625
+      },
+      "target_rewind": {
+        "bytes": 24287232,
+        "gib": 0.022619247436523438
+      },
+      "backend_lane": {
+        "bytes": 800264,
+        "gib": 0.0007453039288520813
+      },
+      "drafter_kv": {
+        "bytes": 42086400,
+        "gib": 0.039196014404296875
+      },
+      "drafter_pending_taps": {
+        "bytes": 589824,
+        "gib": 0.00054931640625
+      },
+      "drafter_newest": {
+        "bytes": 0,
+        "gib": 0
+      },
+      "global_kv_per_token": {
+        "bytes": 16896,
+        "gib": 1.5735626220703125e-05
+      }
+    },
+    "tracked": {
+      "weights_check": {
+        "bytes": 13796840448,
+        "gib": 12.849308967590332
+      },
+      "first_stream_state": {
+        "bytes": 3538677700,
+        "gib": 3.29565042629838
+      },
+      "model": {
+        "bytes": 17857791388,
+        "gib": 16.63136425241828
+      },
+      "per_stream": {
+        "bytes": 331130756,
+        "gib": 0.3083895482122898
+      },
+      "extra_streams": {
+        "bytes": 2317915292,
+        "gib": 2.1587268374860287
+      },
+      "ready": {
+        "bytes": 31689857592,
+        "gib": 29.51347976177931
+      }
+    },
+    "rooms": {
+      "weights": {
+        "bytes": 31692161024,
+        "gib": 29.515625
+      },
+      "first_stream_state": {
+        "bytes": 17373047336,
+        "gib": 16.1799111738801
+      },
+      "after_model": {
+        "bytes": 13834369636,
+        "gib": 12.88426074758172
+      },
+      "extra_streams": {
+        "bytes": 13834369636,
+        "gib": 12.88426074758172
+      },
+      "after_streams": {
+        "bytes": 2303432,
+        "gib": 0.002145238220691681
+      }
+    }
+  },
+  "next_context": {
+    "context": 679665,
+    "admitted": false,
+    "refused_at": "streams",
+    "message": "--parallel 8 exceeds the room for Mini CUDA lanes beside one request at --context 679665",
+    "components": {
+      "target_weights": {
+        "bytes": 13796840448,
+        "gib": 12.849308967590332
+      },
+      "vision_weights": null,
+      "vision_working": null,
+      "vision_prompt_rows": null,
+      "drafter_weights_and_padding": {
+        "bytes": 522273240,
+        "gib": 0.4864048585295677
+      },
+      "drafter_prepared_head": {
+        "bytes": 0,
+        "gib": 0
+      },
+      "dense_scratch": {
+        "bytes": 9570304,
+        "gib": 0.008913040161132812
+      },
+      "model_working": {
+        "bytes": 3118299888,
+        "gib": 2.9041430801153183
+      },
+      "backend_shared": {
+        "bytes": 6406480,
+        "gib": 0.005966499447822571
+      },
+      "drafter_shared_other": {
+        "bytes": 31261696,
+        "gib": 0.029114723205566406
+      },
+      "drafter_shared_taps": {
+        "bytes": 37748736,
+        "gib": 0.03515625
+      },
+      "drafter_attention_partials": {
+        "bytes": 4259840,
+        "gib": 0.00396728515625
+      },
+      "target_global_kv": {
+        "bytes": 0,
+        "gib": 0
+      },
+      "target_page_table": {
+        "bytes": 10624,
+        "gib": 9.894371032714844e-06
+      },
+      "target_local_kv": {
+        "bytes": 259522560,
+        "gib": 0.24169921875
+      },
+      "target_conv": {
+        "bytes": 3833856,
+        "gib": 0.003570556640625
+      },
+      "target_rewind": {
+        "bytes": 24287232,
+        "gib": 0.022619247436523438
+      },
+      "backend_lane": {
+        "bytes": 800264,
+        "gib": 0.0007453039288520813
+      },
+      "drafter_kv": {
+        "bytes": 42086400,
+        "gib": 0.039196014404296875
+      },
+      "drafter_pending_taps": {
+        "bytes": 589824,
+        "gib": 0.00054931640625
+      },
+      "drafter_newest": {
+        "bytes": 0,
+        "gib": 0
+      },
+      "global_kv_per_token": {
+        "bytes": 16896,
+        "gib": 1.5735626220703125e-05
+      }
+    },
+    "rooms": {
+      "weights": {
+        "bytes": 31692161024,
+        "gib": 29.515625
+      },
+      "first_stream_state": {
+        "bytes": 17373047336,
+        "gib": 16.1799111738801
+      },
+      "after_model": {
+        "bytes": 13834369632,
+        "gib": 12.88426074385643
+      },
+      "extra_streams": {
+        "bytes": 13834369632,
+        "gib": 12.88426074385643
+      },
+      "after_streams": null
+    }
+  },
+  "recipe": {
+    "context": 678912,
+    "vision": false,
+    "last_loop_kv": false,
+    "host_embed": true,
+    "result": {
+      "context": 678912,
+      "pool_tokens": 681472,
+      "fixed_bytes_per_stream": 331130748,
+      "prefix_retention": {
+        "pages": 2662,
+        "bytes": 11514150912,
+        "marks": 64
+      },
+      "admitted": true,
+      "refused_at": null,
+      "message": null,
+      "components": {
+        "target_weights": {
+          "bytes": 13796840448,
+          "gib": 12.849308967590332
+        },
+        "vision_weights": null,
+        "vision_working": null,
+        "vision_prompt_rows": null,
+        "drafter_weights_and_padding": {
+          "bytes": 522273240,
+          "gib": 0.4864048585295677
+        },
+        "drafter_prepared_head": {
+          "bytes": 0,
+          "gib": 0
+        },
+        "dense_scratch": {
+          "bytes": 9570304,
+          "gib": 0.008913040161132812
+        },
+        "model_working": {
+          "bytes": 3118299888,
+          "gib": 2.9041430801153183
+        },
+        "backend_shared": {
+          "bytes": 6406480,
+          "gib": 0.005966499447822571
+        },
+        "drafter_shared_other": {
+          "bytes": 31261696,
+          "gib": 0.029114723205566406
+        },
+        "drafter_shared_taps": {
+          "bytes": 37748736,
+          "gib": 0.03515625
+        },
+        "drafter_attention_partials": {
+          "bytes": 4259840,
+          "gib": 0.00396728515625
+        },
+        "target_global_kv": {
+          "bytes": 11514150912,
+          "gib": 10.723388671875
+        },
+        "target_page_table": {
+          "bytes": 10612,
+          "gib": 9.883195161819458e-06
+        },
+        "target_local_kv": {
+          "bytes": 259522560,
+          "gib": 0.24169921875
+        },
+        "target_conv": {
+          "bytes": 3833856,
+          "gib": 0.003570556640625
+        },
+        "target_rewind": {
+          "bytes": 24287232,
+          "gib": 0.022619247436523438
+        },
+        "backend_lane": {
+          "bytes": 800264,
+          "gib": 0.0007453039288520813
+        },
+        "drafter_kv": {
+          "bytes": 42086400,
+          "gib": 0.039196014404296875
+        },
+        "drafter_pending_taps": {
+          "bytes": 589824,
+          "gib": 0.00054931640625
+        },
+        "drafter_newest": {
+          "bytes": 0,
+          "gib": 0
+        },
+        "global_kv_per_token": {
+          "bytes": 16896,
+          "gib": 1.5735626220703125e-05
+        }
+      },
+      "tracked": {
+        "weights_check": {
+          "bytes": 13796840448,
+          "gib": 12.849308967590332
+        },
+        "first_stream_state": {
+          "bytes": 3538677692,
+          "gib": 3.2956504188477993
+        },
+        "model": {
+          "bytes": 17857791380,
+          "gib": 16.6313642449677
+        },
+        "per_stream": {
+          "bytes": 331130748,
+          "gib": 0.3083895407617092
+        },
+        "extra_streams": {
+          "bytes": 2317915236,
+          "gib": 2.1587267853319645
+        },
+        "ready": {
+          "bytes": 31689857528,
+          "gib": 29.513479702174664
+        }
+      },
+      "rooms": {
+        "weights": {
+          "bytes": 31692161024,
+          "gib": 29.515625
+        },
+        "first_stream_state": {
+          "bytes": 17373047336,
+          "gib": 16.1799111738801
+        },
+        "after_model": {
+          "bytes": 13834369644,
+          "gib": 12.884260755032301
+        },
+        "extra_streams": {
+          "bytes": 13834369644,
+          "gib": 12.884260755032301
+        },
+        "after_streams": {
+          "bytes": 2303496,
+          "gib": 0.0021452978253364563
+        }
+      }
+    }
+  }
+}
